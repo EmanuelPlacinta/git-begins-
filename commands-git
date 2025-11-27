@@ -4,3 +4,4 @@ git add commands-git
 git commit -m "..."
 git push
 
+git fetch
