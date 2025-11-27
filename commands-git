@@ -5,3 +5,7 @@ git commit -m "..."
 git push
 
 git fetch
+
+
+git branch <...>
+git checkout <...>
