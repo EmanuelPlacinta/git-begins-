@@ -1,0 +1,6 @@
+git clone <URL_du_repository>
+
+git add commands-git
+git commit -m "..."
+git push
+
